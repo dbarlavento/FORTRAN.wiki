@@ -1,5 +1,3 @@
-# Bibliografia
-
 ## Sites
 * fortran-lang.org/en/learn/quickstart
 
