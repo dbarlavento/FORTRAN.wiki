@@ -2,7 +2,9 @@
 
 ## Compilador e bibliotecas
 
-Utilizarei o compilador GNU GFortran. Para instalas o GFortran no OpenBSD:
+Estou utilizando o compilador GNU GFortran. 
+
+Para instalar o GFortran no OpenBSD:
 	
 	$doas pkg_add g95
  
