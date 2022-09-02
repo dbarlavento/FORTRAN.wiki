@@ -1,0 +1,35 @@
+# Descrição e exemplos dos tipos de dados intrinsecos a Fortran.
+
+## Integer
+Representa números inteiros.
+São escritas da mesma forma que números inteiros na matemática.
+Uma constante integer é uma string contendo apenas números de 0 a 9.
+Uma constante integer pode ser seguida por um caracter '_' e um nome
+para designar o parâmetro KIND.
+
+Ex.:   
+
+        23 0 123456789 -10 42_long 42_short
+
+Real
+Representa os números reais.
+Fortran permite duas formas de representar constantes reais:
+1. Positional Form (forma posicional): igual a representação decimal
+   mais comum onde o ponto '.' define o valor de cada algarismo.
+   assim como o tipo integer é permitido o uso de '_' seguido de um
+   nome para representar um tipo para o parâmetro KIND.
+
+Ex.: 	
+
+        13.5 0.12345 123.45678 00.30_double 0.123456_quad
+
+2. Exponetial form (forma exponencial): a famosa notação cientifica.
+   Consiste de um número real seguido pela letra 'e' e um inteiro
+   com ou sem sinal que representa a posição real do ponto decimal.
+   Também pode ser usado a notação para o parâmtro KIND.
+
+Ex.: 	
+        
+        23.4e5 para 2340000
+        1.0e-9 para 0,000000001
+        1.0e-3_double
