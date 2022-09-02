@@ -8,6 +8,6 @@ Até agora estou compilando e executando os programas no OpenBDS
 
 ## O que aprendi até agora
 
-1. Preparação do ambiente
+1. [Preparação do ambiente de desenvolvimento](https://github.com/dbarlavento/FORTRAN/wiki/Preparando-o-ambiente)
 2. Introdução aos elementos básicos
 3. Tipos de dados
