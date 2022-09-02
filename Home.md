@@ -1,0 +1,13 @@
+# Aprendendo FORTRAN
+## Antes de tudo ...
+Este é um projeto pessoal para o aprendizado da linguagem de programação FORTRAN.
+
+Nenhum programa deverá ser tomado como correto e funcional.
+
+Até agora estou compilando e executando os programas no OpenBDS
+
+## O que aprendi até agora
+
+1. Preparação do ambiente
+2. Introdução aos elementos básicos
+3. Tipos de dados
