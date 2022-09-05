@@ -42,33 +42,3 @@ x e y são do tipo real conforme definição anteiro.
 Ex.: 	
 
         (1.0, -1.0) (-1.0, 3.1e-27) (3.14_double, -7.0_double)
-
-## Operadores aritméticos 
-Os operadores aritméticos são utilizados em combinação com os tipos 
-integer, real e complex para formarem expressões matemáticas.
-Os operadores aritméticos em Fortran são:
-			+ - * / **
-O operador ** é utilizado para a pontenciação.
-
-Ex.: 	
-
-        4**2 equivale a 4²
-
-Os operadores + e - podem ser utilizados como operadores unários
-indicando as operações de identidade e negação respectivamente.
-A divisão inteira remove qualquer parte fracionária do resultado,
-25 / 2, resulta 12 e não 12.5.
-Para que o resultado seja um número real devem ser usados números reais
-na divisão: 25.0 / 2, resulta 12.5.
-Caso o dividendo ou divisor sejam negativos o resultado será negativo.
-
-## Operadores relacionais
-
-Em fortran 2003 são:
-
-        	<		Menor que
-	        <= 	        Menor ou igual a
-	        == 	        Igual a
-	        /=		diferente de
-	        >=		Maior ou igual
-	        >		Maio que
