@@ -34,9 +34,7 @@ Em fortran 2003 são:
         >=		Maior ou igual
         >		Maio que
 
-O resultado de uma expressão relacional é um valor lógico:
-
-        .true. ou .false.
+O resultado de uma expressão relacional é um valor lógico.
 
 Dados do tipo complex só podem ser comparados pelos operadores '==' e '/='.
 A comparação de dados dos tipos real e complex utilizando '==' ou '/=' 
