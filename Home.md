@@ -2,6 +2,8 @@
 ## Antes de tudo ...
 Este é um projeto pessoal para o aprendizado da linguagem de programação FORTRAN.
 
+Esta wiki pode conter erros e informações incompletas.
+
 Nenhum programa deverá ser tomado como correto e funcional.
 
 Até agora estou compilando e executando os programas no OpenBDS.
