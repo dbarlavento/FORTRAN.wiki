@@ -23,6 +23,8 @@ Para que o resultado seja um número real devem ser usados números reais
 na divisão: 25.0 / 2, resulta 12.5.
 Caso o dividendo ou divisor sejam negativos o resultado será negativo.
 
+## Operadores lógicos
+
 ## Operadores relacionais
 
 Em fortran 2003 são:
