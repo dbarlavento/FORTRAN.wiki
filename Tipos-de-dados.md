@@ -42,3 +42,12 @@ x e y são do tipo real conforme definição anteiro.
 Ex.: 	
 
         (1.0, -1.0) (-1.0, 3.1e-27) (3.14_double, -7.0_double)
+## Logical
+Representa os valores lógicos VERDADEIRO e FALSO. Fortran possui duas 
+constantes para representa-los:
+
+        .true.    verdadeiro
+        .false.   falso
+
+Tipos de dados logical podem ser alterados por parâmetros KIND 
+quando precedidos por '_'.
