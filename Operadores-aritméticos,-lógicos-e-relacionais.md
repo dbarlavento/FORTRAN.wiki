@@ -24,6 +24,19 @@ na divisão: 25.0 / 2, resulta 12.5.
 Caso o dividendo ou divisor sejam negativos o resultado será negativo.
 
 ## Operadores lógicos
+Operadores lógicos combinam valores lógicos para formar sentensas 
+que podem ser classificadas como VERDADEIRAS ou FALSAS (.true. ou .false.).
+Os operadores lógicos em fortran são: .not., .and., .or., .eqv., .neqv..
+
+O operador .not. é um operador unário.
+
+Segue uma tabela com os valores da aplicação dos operadores lógicos:
+
+    p    q    .not. p    p .and. q    p .or. q    p .eqv. q    p .neqv. q
+    V    V       F           V           V            V            F
+    V    F       F           F           V            F            V
+    F    V       V           F           V            F            V
+    F    F       V           F           F            V            F
 
 ## Operadores relacionais
 
