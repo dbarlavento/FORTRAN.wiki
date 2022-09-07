@@ -4,8 +4,8 @@
 Representa números inteiros.
 
 São escritas da mesma forma que números inteiros na matemática.
-Uma constante integer é uma string contendo apenas números de 0 a 9.
-Uma constante integer pode ser seguida por um caracter '_' e um nome
+Uma constante *integer* é uma *string* contendo apenas números de 0 a 9.
+Uma constante *integer* pode ser seguida por um caracter '_' e um nome
 para designar o parâmetro KIND.
 
 Exemplos válidos do tipo *integer*:
