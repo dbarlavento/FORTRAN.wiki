@@ -54,9 +54,9 @@ Exemplos válidos do tipo *complex*:
 Representa os valores lógicos VERDADEIRO e FALSO. Fortran possui duas 
 constantes para representa-los:
 
-| .true. | verdadeiro |
+| verdadeiro | falso|
 |:---:|:---:|
-|.false. | falso |
+| `.true.` | `.false.` |
 
 Tipos de dados logical podem ser alterados por parâmetros KIND 
 quando precedidos por '_'.
