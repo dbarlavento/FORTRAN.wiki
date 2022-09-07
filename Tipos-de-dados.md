@@ -45,7 +45,7 @@ Representa números complexos.
 São representados por um par ordenado de números na forma (x, y), onde
 x e y são do tipo real conforme definição anteiro.
 
-Exemplos válidos do tipo *complex* 	
+Exemplos válidos do tipo *complex*: 	
 ```
 	(1.0, -1.0) (-1.0, 3.1e-27) (3.14_double, -7.0_double)
 ```
@@ -54,8 +54,9 @@ Exemplos válidos do tipo *complex*
 Representa os valores lógicos VERDADEIRO e FALSO. Fortran possui duas 
 constantes para representa-los:
 ```
-	.true.    verdadeiro
-	.false.   falso
+	| .true. | verdadeiro |
+	|:---:|:---:|
+	|.false. | falso |
 ```
 
 Tipos de dados logical podem ser alterados por parâmetros KIND 
@@ -64,7 +65,7 @@ quando precedidos por '_'.
 ## Character
 Representa conjuntos de caracteres.
 
-Uma constante character é formada por uma sequência de qualquer caractere
+Uma constante *character* é formada por uma sequência de qualquer caractere
 válido no sistema computacional alvo delimitados por aspas duplas.
 ```
 	"uma string!"
@@ -78,7 +79,7 @@ seguidas, sem outro caractere entre elas.
 ```
 
 O tipo caractere pode ser alterado pelo operador KIND, neste caso
-o novo tipo deve ser definido antes da constante character.
+o novo tipo deve ser definido antes da constante *character*.
 ```
 iso_10646_"lá lá lá"
 ```
