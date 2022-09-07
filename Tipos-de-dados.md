@@ -51,3 +51,22 @@ constantes para representa-los:
 
 Tipos de dados logical podem ser alterados por parâmetros KIND 
 quando precedidos por '_'.
+
+## Character
+Representa conjuntos de caracteres.
+
+Uma constante character é formada por uma sequência de qualquer caractere
+válido no sistema computacional alvo delimitados por aspas duplas.
+
+        "uma string!"
+        "aeiou 12345"
+
+Para representar as próprias aspas duplas, são utilizadas duas aspas duplas 
+seguidas, sem outro caractere entre elas.
+
+        "E ele disse: ""Ser ou não ser"""
+
+O tipo caractere pode ser alterado pelo operador KIND, neste caso
+o novo tipo deve ser definido antes da constante character.
+
+        iso_10646_"lá lá lá"
