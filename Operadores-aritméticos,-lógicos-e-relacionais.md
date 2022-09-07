@@ -51,7 +51,8 @@ Os operadores lógicos em fortran são: .not., .and., .or., .eqv., .neqv..
 
 O operador .not. é um operador unário.
 
-Tabela com os valores da aplicação dos operadores lógicos:
+Tabela com os valores da aplicação dos operadores lógicos (V para 
+verdadeiro e F para falso):
 
 | p | q | .not. p | p .and. q | p .or. q | p .eqv. q | p .neqv. q |
 |:---:|:---:|  :---:  |   :---:   |   :---:  |   :---:   |    :---:   |
