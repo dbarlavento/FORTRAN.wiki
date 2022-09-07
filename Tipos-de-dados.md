@@ -17,7 +17,7 @@ Exemplos válidos do tipo *integer*:
 Representa os números reais.
 
 Fortran permite duas formas de representar constantes reais:
-1. Positional Form (forma posicional): igual a representação decimal
+1. *Positional Form* (forma posicional): igual a representação decimal
    mais comum onde o ponto '.' define o valor de cada algarismo.
    assim como o tipo integer é permitido o uso de '_' seguido de um
    nome para representar um tipo para o parâmetro KIND.
@@ -27,7 +27,7 @@ Exemplos válidos do tipo *real* em *positional form*:
 	13.5 0.12345 123.45678 00.30_double 0.123456_quad
 ```
 
-2. Exponential form (forma exponencial): a famosa notação cientifica.
+2. *Exponential form* (forma exponencial): a famosa notação cientifica.
    Consiste de um número real seguido pela letra 'e' e um inteiro
    com ou sem sinal que representa a posição real do ponto decimal.
    Também pode ser usado a notação para o parâmetro KIND.
