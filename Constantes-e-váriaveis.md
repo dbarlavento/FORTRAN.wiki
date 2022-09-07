@@ -1,3 +1,1 @@
 # Constantes e Váriaveis
-
-##
