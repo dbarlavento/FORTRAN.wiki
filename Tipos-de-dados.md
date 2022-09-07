@@ -68,7 +68,7 @@ Uma constante *character* é formada por uma sequência de qualquer caractere
 válido no sistema computacional alvo delimitados por aspas duplas.
 ```
 	"uma string!"
-   "aeiou 12345"
+	"aeiou 12345"
 ```
 
 Para representar as próprias aspas duplas, são utilizadas duas aspas duplas 
@@ -80,5 +80,5 @@ seguidas, sem outro caractere entre elas.
 O tipo caractere pode ser alterado pelo operador KIND, neste caso
 o novo tipo deve ser definido antes da constante *character*.
 ```
-iso_10646_"lá lá lá"
+	iso_10646_"lá lá lá"
 ```
