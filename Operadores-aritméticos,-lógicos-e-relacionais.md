@@ -67,3 +67,12 @@ Em fortran:
         end if
 
 A função abs() retorna o módulo do valor passado como parâmetro.
+
+## Operações com character
+O operador // (concatenação) é o único que aplicado a oporandos do 
+tipo character produz como resultado uma constante do tipo character.
+
+        "string_01 "//"string_02", resulta: "string_01 string_02"
+
+Operadores relacionais podem ser utilizados para compara valores 
+do tipo character.
