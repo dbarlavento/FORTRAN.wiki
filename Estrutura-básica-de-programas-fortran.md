@@ -1,11 +1,11 @@
 # Um programa simples
-Primeiro programa em Fortran:
+Exemplo de um programa simples em Fortran:
 ```
 ! Primeiro programa em Fortran
 
 program primeiro
 	implicit none
-	character, parameter :: mensagem = "Meu primeiro programa!"
-	print *, mensagem
+	integer, parameter :: n = 1
+	print *, "Meu programa número ", n
 end program primeiro
 ```
