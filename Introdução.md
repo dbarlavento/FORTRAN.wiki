@@ -31,7 +31,7 @@ Na terceira linha temos a instrução:
 print *, "Meu primeiro programa"
 ```
 
-a instrução ```print```, como o nome sugere, imprime a string entre aspas 
+A instrução ```print```, como o nome sugere, imprime a string entre aspas 
 passada como parâmetro depois da virgula. O asterisco indica a ```print```
 que nenhuma formatação ou disposição está sendo especificada.
-Mais detalhes em: **link aqui***
+Mais detalhes em: **link aqui**
