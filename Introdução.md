@@ -35,3 +35,24 @@ A instrução ```print```, como o nome sugere, imprime a string entre aspas
 passada como parâmetro depois da virgula. O asterisco indica a ```print```
 que nenhuma formatação ou disposição está sendo especificada.
 Mais detalhes em: **link aqui**
+
+## Variáveis, constantes e expressões aritméticas
+
+```
+! Usando variáveis, constantes e expressões aritméticas (ex_02.f03)
+! Converte de Fahrenheit para Celsius
+program ex_02
+
+	implicit none
+
+	real, parameter :: f = 0.0
+	real :: c
+
+	c = 5 * (f - 32) / 9
+
+	print *, f, "->", c
+
+end program ex_02
+```
+
+
