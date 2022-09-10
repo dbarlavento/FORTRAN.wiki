@@ -19,7 +19,7 @@ ignorada pelo compilador:
 ```
 
 Na segunda linha temos ```program``` e na última ```end program```.
-Estas declaração, seguidas pelo nome do programa (ex_01) indicam o 
+Estas declarações, seguidas pelo nome do programa, ex_01, indicam o 
 início e o fim do programa. Todos os programas em Fortran iniciam
 e terminam desta forma. O nome do programa é definido pelo programador, 
 deve iniciar com uma letra, maiúscula o minúscula, e ter no máximo
@@ -31,24 +31,31 @@ Na terceira linha temos a instrução:
 print *, "Meu primeiro programa"
 ```
 
-A instrução ```print```, como o nome sugere, imprime a string entre aspas 
-passada como parâmetro depois da virgula. O asterisco indica a ```print```
+A instrução ```print```, como o nome sugere, imprime na tela 
+a string entre aspas passada como parâmetro depois da virgula. 
+O asterisco indica a ```print```
 que nenhuma formatação ou disposição está sendo especificada.
 Mais detalhes em: **link aqui**
 
 ## Variáveis, constantes e expressões aritméticas
 
+No programa abaixo mostra a declaração de uma variável, uma constante e 
+a execução de uma expressão aritmética.
+Também há um exemplo de leitura de valores por meio do prompt de comando.
+
 ```
 ! Usando variáveis, constantes e expressões aritméticas (ex_02.f03)
-! Converte de Fahrenheit para Celsius
+! Converte o valor inserido de Fahrenheit para Celsius
 program ex_02
 
 	implicit none
 
-	real, parameter :: f = 0.0
-	real :: c
+	real, parameter :: const = 32.0 
+	real :: c, f
 
-	c = 5 * (f - 32) / 9
+	read(*,*) f
+
+	c = (f - const) * 5.0 / 9.0
 
 	print *, f, "->", c
 
