@@ -78,7 +78,7 @@ programa.
 
 A declaração de constantes nomeadas seguem o padrão:
 
-	**tipo, parameter :: nome = valor**
+	tipo, parameter :: nome = valor
 
 Em seguida há a declaração das variáveis ```c``` e ```f```. A declaração
 de variáveis é semelhante a declaraçãoes de constantes, sendo notavel a 
@@ -87,7 +87,7 @@ atribuição de valores não é necessária.
 
 As variáveis são declaradas no seguinte padrão:
 
-	**tipo :: nome_1, nome_2, ... , nome_n**
+	tipo :: nome_1, nome_2, ... , nome_n
 
 O programa faz a leitura de valores por meio do *prompt* de comandos através
 da instrução 
