@@ -62,5 +62,55 @@ program ex_02
 
 end program ex_02
 ```
+Neste programa a instrução ```implicit none``` informa ao compilador 
+que todas as variáveis utilizadas estarão explicitamente declaradas 
+no início do programa. Sem esta instrução, Fortran atribui os tipos das 
+variáveis de acordo com a letra inicial de seus identificadores.
+É uma boa prática sempre utilizar ```implicit none``` e evitar o uso de
+variáveis implicitas.
+
+A instrução ```real, parameter :: const = 32.0``` declara uma constante
+nomeada (```cosnt```), por meio da instrução ```parameter```, como sendo 
+do tipo ```real``` e atribui a ela o valor ```32.0```.
+
+As constantes, assim como as variáveis devem ser declaradas no início do 
+programa.
+
+A declaração de constantes nomeadas seguem o padrão:
+
+	**tipo, parameter :: nome = valor**
+
+Em seguida há a declaração das variáveis ```c``` e ```f```. A declaração
+de variáveis é semelhante a declaraçãoes de constantes, sendo notavel a 
+ausência da instrução ```parameter```. Na declaração de variáveis a
+atribuição de valores não é necessária.
+
+As variáveis são declaradas no seguinte padrão:
+
+	**tipo :: nome_1, nome_2, ... , nome_n**
+
+O programa faz a leitura de valores por meio do *prompt* de comandos através
+da instrução 
+
+```read(*,*) f```
 
 
+Aqui o valor digitado no teclado é lido e guardado na variável ```f```. 
+
+Depois de ler o valor a converter temos a expressão aritmética que realiza 
+os cálculos necessários:
+
+```
+c = (f - const) * 5.0 / 9.0
+```
+
+Nesta declaração é a tribuido a ```c``` o valor de 
+```(f - const) * 5.0 / 9.0```. É importante notar o uso dos parenteses para 
+garantir a ordem correta da operação de subtração. Em Fortran quando 
+uma expressão tem operadores com a mesma precedência eles são analizados
+da esquerda para direita, neste caso primeiro é realizada a subtração entre
+parentesis, seguida da multiplicação e depois a divisão.
+
+Por fim vemos uma instrução ```print``` um pouco diferente da anterior.
+Quando se quer imprimir multiplos valores, sejam variáveis ou constantes, 
+deve-se separa-los por virgulas.
