@@ -105,11 +105,11 @@ c = (f - const) * 5.0 / 9.0
 ```
 
 Nesta declaração é a tribuido a ```c``` o valor de 
-```(f - const) * 5.0 / 9.0```. É importante notar o uso dos parenteses para 
+```(f - const) * 5.0 / 9.0```. É importante notar o uso dos parêntesis para 
 garantir a ordem correta da operação de subtração. Em Fortran quando 
 uma expressão tem operadores com a mesma precedência eles são analizados
 da esquerda para direita, neste caso primeiro é realizada a subtração entre
-parentesis, seguida da multiplicação e depois a divisão.
+parêntesis, seguida da multiplicação e depois a divisão.
 
 Por fim vemos uma instrução ```print``` um pouco diferente da anterior.
 Quando se quer imprimir multiplos valores, sejam variáveis ou constantes, 
