@@ -111,6 +111,7 @@ uma expressão tem operadores com a mesma precedência eles são analizados
 da esquerda para direita, neste caso primeiro é realizada a subtração entre
 parêntesis, seguida da multiplicação e depois a divisão.
 
-Por fim vemos uma instrução ```print``` um pouco diferente da anterior.
+Por fim vemos uma instrução ```print``` um pouco diferente da utilizada no 
+primeiro exemplo e de ```print *, "Digite o valor em F°"```.
 Quando se quer imprimir multiplos valores, sejam variáveis ou constantes, 
 deve-se separa-los por virgulas.
