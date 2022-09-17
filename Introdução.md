@@ -166,4 +166,4 @@ Se o valor de ```c``` não estiver em nenhum dos intervalos anteriores
 a instrução ```print *, 'Que calor!'``` é executada.
 
 Note o uso do operador lógico ```.and.``` na sugunda proposição. 
-Operadores lógicos estão explicados [aqui](://github.com/dbarlavento/FORTRAN/wiki/Operadores-aritm%C3%A9ticos,-l%C3%B3gicos-e-relacionais#operadores-l%C3%B3gicos).
+Operadores lógicos estão explicados [aqui](https://github.com/dbarlavento/FORTRAN/wiki/Operadores-aritm%C3%A9ticos,-l%C3%B3gicos-e-relacionais#operadores-l%C3%B3gicos).
